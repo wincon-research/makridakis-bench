@@ -1,0 +1,46 @@
+{
+  "model": "Coherent retail panel ensemble. Category LightGBM, direct CUDA neural forecasts, cross-store attention and a temporal patch model allocate bottom demand. Regularized calendar/SNAP forecasts, annual analogs, local calendar shape and a CUDA aggregate model set separate weekly-mean and daily-shape targets. Soft reconciliation balances crossed levels. A separate aggregate SKU learner supplies modest item and region-item corrections.",
+  "validation": {
+    "metric": "12-level WRMSSE (lower is better)",
+    "cutoffs": [
+      1913,
+      1885,
+      1857,
+      1829,
+      1577,
+      1549,
+      1605
+    ],
+    "previous_ensemble_scores": [
+      0.555449,
+      0.488009,
+      0.557018,
+      0.643822,
+      0.648702,
+      0.473136,
+      0.598502
+    ],
+    "selected_ensemble_scores": [
+      0.554742,
+      0.487874,
+      0.556336,
+      0.644342,
+      0.647236,
+      0.471799,
+      0.597056
+    ],
+    "recent_three_mean": 0.532984,
+    "seven_window_mean": 0.565627,
+    "baseline_recent_three_mean": 0.740026,
+    "protocol": "No validation-horizon sales are used by any predictor. Each cohort model was trained no later than the start of its earliest window. The second window group uses an older fitted cohort.",
+    "earlier_source_refit": "1913 0.5753110885642138 (30490, 28)"
+  },
+  "selection": [
+    "std",
+    "p4",
+    1.4,
+    1,
+    0.2,
+    1
+  ]
+}

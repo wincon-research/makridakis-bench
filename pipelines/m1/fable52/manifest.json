@@ -1,0 +1,10 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "base.py",
+    "sfc.py",
+    "gnn.py",
+    "ens.json",
+    "nn_packs.pkl"
+  ]
+}

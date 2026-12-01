@@ -1,0 +1,11 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "lgbm12_final.txt",
+    "lgbm18_final.txt",
+    "lgbm_1885.txt",
+    "neural.pt",
+    "model_metadata.json",
+    "agg_final.txt"
+  ]
+}

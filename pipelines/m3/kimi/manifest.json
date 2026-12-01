@@ -1,0 +1,6 @@
+{
+  "artifacts": [
+    "lgb_models.pkl"
+  ],
+  "entrypoint": "forecast.py"
+}

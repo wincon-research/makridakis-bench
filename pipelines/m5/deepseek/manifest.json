@@ -1,0 +1,5 @@
+{
+  "artifacts": [],
+  "entrypoint": "forecast.py",
+  "notes": "no fitted artifacts: the statistical model is closed-form and the GRU is retrained from the supplied training packet at inference time (deterministic seeds, GPU if available, graceful fallback to statistical-only)"
+}

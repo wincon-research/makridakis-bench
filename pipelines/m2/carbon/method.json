@@ -1,0 +1,23 @@
+{
+  "summary": "4-Family Regime-Adaptive Geometric Ensemble (StatSuite v3 + IRLS Exact-MAPE Penalized Linear Basis + 9-seed 3-Architecture CUDA PyTorch Ensemble + 4-seed Exact-MAPE LightGBM) with 2xS seasonal-invariant detrending, YoY inflection features, short-series peer transfer, and strict hierarchy enforcement.",
+  "model_families": {
+    "statistical_v3": "Exact 2xS centered moving-average + deseasonalized median despiking, DynamicOptimizedTheta + AutoARIMA + damped/auto AutoETS + AutoTheta + SeasonalNaive, SNR anchor shrinkage, and non-parametric 1/r weighted-median MAPE calibration.",
+    "linear_irls_v1": "Multi-alpha Iteratively Reweighted Least Squares (IRLS) Ridge ensemble optimizing exact Equal-Series MAPE over damped multi-horizon YoY inflection & cross-series group projections.",
+    "neural_gpu_v2": "9-seed CUDA PyTorch ensemble on NVIDIA L4 across 3 architectures (MultiScaleMLPNetV2, Conv1DBasisNetV2, GRUAttnBasisNetV2) trained end-to-end on exact Equal-Series MAPE loss.",
+    "tabular_lgbm_v3": "4-seed cross-series group-aware LightGBM ensemble under sample-weighted L1 exact MAPE objective with multi-window YoY deceleration features.",
+    "reconciliation": "Causal regime gating (0.35 Stat + 0.40 LinearIRLS + 0.15 NeuralGPU + 0.10 LightGBM), length-adaptive correlated peer transfer, and strict historical pairwise & subset-sum hierarchy enforcement."
+  },
+  "validation_origin_1": {
+    "protocol": "6-origin rolling chronological training-only backtest (174 series-windows, 2124 forecast points) + strict 6-fold Leave-One-Split-Out (LOSO) cross-validation.",
+    "progression_6split_mape": {
+      "origin_1_refitted_v2_3family": 16.8533,
+      "stat_suite_v3_standalone": 16.9233,
+      "linear_irls_v1_standalone": 16.8253,
+      "pytorch_gpu_v2_standalone": 18.1804,
+      "lgbm_v3_standalone": 18.7444,
+      "final_4family_v3_ensemble": 15.9754,
+      "strict_6fold_loso_mape": 15.9754,
+      "strict_6fold_loso_smape": 15.3985
+    }
+  }
+}

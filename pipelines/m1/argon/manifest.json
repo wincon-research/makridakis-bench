@@ -1,0 +1,8 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "stat_cache.npz",
+    "lgb_models.pkl",
+    "nn_models.pt"
+  ]
+}

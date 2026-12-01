@@ -1,0 +1,31 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "harness.py",
+    "ensemble_v1.py",
+    "stat_core.py",
+    "baseline.py",
+    "features.py",
+    "run_tab.py",
+    "run_neural.py",
+    "weights_origin.json",
+    "tabflat.lgb",
+    "nn_1828.pt",
+    "nn_2023.pt",
+    "adv.py",
+    "gp_core.py",
+    "ensemble_v3.py",
+    "panel.py",
+    "robust_states.py",
+    "calibrate.py",
+    "refine.py",
+    "ensemble_v4.py",
+    "mvar.py",
+    "calendar_calibration.json",
+    "shape.py",
+    "pooled_season.py",
+    "second_post.py",
+    "phase_shift.py",
+    "coherence.py"
+  ]
+}

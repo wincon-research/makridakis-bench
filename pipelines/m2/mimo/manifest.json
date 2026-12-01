@@ -1,0 +1,7 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "fcstlib.py",
+    "ensemble.json"
+  ]
+}

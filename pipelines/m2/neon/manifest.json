@@ -1,0 +1,12 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "m2_pipeline.py",
+    "artifacts/lgbm_standalone.pkl",
+    "artifacts/lgbm_calres.pkl",
+    "artifacts/huber_bag.pkl",
+    "artifacts/torch_tabresmlp.pt",
+    "artifacts/torch_calres.pt",
+    "artifacts/ensemble_config.json"
+  ]
+}

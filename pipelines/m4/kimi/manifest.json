@@ -1,0 +1,15 @@
+{
+  "artifacts": [
+    "lgbm_final.txt",
+    "lgbm2_final.txt",
+    "neural_final.pt",
+    "neural2_final.pt",
+    "ml_features.py",
+    "ensemble_weights.json",
+    "lgbm_special0_final.txt",
+    "lgbm_special1_final.txt",
+    "lgbm_special3_final.txt",
+    "stacker_final.txt",
+    "stacker_small_final.txt"
+  ]
+}

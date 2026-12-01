@@ -1,0 +1,10 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "lgb_final300b.txt",
+    "blend.json",
+    "features.py",
+    "m5data.py",
+    "nn_model.py"
+  ]
+}

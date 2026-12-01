@@ -1,0 +1,9 @@
+{
+  "method": "tri_blend_ensemble_variance_minimized_market_neutral_v17",
+  "description": "Tri-blend probability forecasting ensemble (35% Statistical Ledoit-Wolf Multivariate Monte Carlo with 25k paths, 60% Tabular LightGBM Classifier with power gamma=3.0, 5% PyTorch ResMLP on CUDA L4 with logit temp=0.50) with heteroscedastic per-quintile shrinkage [0.00, 0.44, 0.18, 0.00, 0.02]. Portfolio weights use a variance-drag minimized dollar-neutral cross-sectional momentum strategy (0.80 r20 + 0.60 r60 + 0.20 r120) with gross L1 exposure = 0.26, longing the top 25 momentum assets (+0.130 gross, +0.0052 each) and shorting the bottom 30 momentum assets (-0.130 gross, -0.00433 each) with daily rebalancing, eliminating quadratic log-return drag and market beta.",
+  "validation_metrics": {
+    "evaluation_window": "15 chronological out-of-sample forward rounds (300 trading days)",
+    "mean_rps": 0.145483,
+    "portfolio_concatenated_ir": 3.0347
+  }
+}

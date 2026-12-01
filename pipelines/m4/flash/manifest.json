@@ -1,0 +1,9 @@
+{
+  "artifacts": [
+    "lgb_model.txt",
+    "lgb_monthly.txt",
+    "lgb_quarterly.txt",
+    "lgb_yearly.txt",
+    "lgb_daily.txt"
+  ]
+}

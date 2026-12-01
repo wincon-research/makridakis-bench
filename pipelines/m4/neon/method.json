@@ -1,0 +1,5 @@
+{
+  "name": "baseline_comb_theta",
+  "description": "Fast Numba-compiled statistical baseline averaging M4 Comb (SES + Holt + Damped on multiplicatively seasonally-adjusted series) and Standard Theta.",
+  "validation": "baseline before validation harness"
+}

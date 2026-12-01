@@ -1,0 +1,22 @@
+{
+  "artifacts": [
+    "features.py",
+    "models_nn.py",
+    "artifacts/config.json",
+    "artifacts/nn_scalers.npz",
+    "artifacts/lgb_vol.txt",
+    "artifacts/lgb_resid_0.txt",
+    "artifacts/lgb_resid_1.txt",
+    "artifacts/lgb_resid_2.txt",
+    "artifacts/lgb_resid_3.txt",
+    "artifacts/nn_transformer_0.pt",
+    "artifacts/nn_transformer_1.pt",
+    "artifacts/nn_transformer_2.pt",
+    "artifacts/nn_corrgraph_0.pt",
+    "artifacts/nn_corrgraph_1.pt",
+    "artifacts/nn_corrgraph_2.pt",
+    "artifacts/nn_tempnet_0.pt",
+    "artifacts/nn_tempnet_1.pt",
+    "artifacts/nn_tempnet_2.pt"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "methods": [
+    "weighted power-mean ensemble (exponent -4 monthly / -3 quarterly): AutoCES(0.34), LightGBM2 in-code(0.22), AnchoredSeasonal(0.18), AutoMFLES(0.14), BaselineMedian(0.05), DOT(0.04), AutoTBATS(0.03); no stored artifacts"
+  ],
+  "validation": "origin_1 training-only chronological cuts F (forward-reveal), 1 (last horizon), 2 (preceding): final weights F/1/2 MAPE 13.30/13.90/17.96 vs prior commit 13.33/13.92/18.06; weight perturbation search (400 samples) found 17 all-cut improvers with coherent pattern LightGBM up/MFLES down. Earlier on same cuts: uniform -3 exponent 13.57/14.10/18.19, geometric 16.02/15.66/21.56; rejected NN2 CUDA, AutoARIMA addition, volatility blending, per-frequency shrinkage."
+}

@@ -1,0 +1,11 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "flib.py",
+    "nnlib.py",
+    "gblib.py",
+    "blend.json",
+    "nn_weights.pt",
+    "gb_models.pkl"
+  ]
+}

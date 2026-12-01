@@ -1,0 +1,3 @@
+{
+  "approach": "0.7 ExtraTrees + 0.3 5-seed LightGBM on rank + market-regime features predicting 20d forward quintile (walk-forward RPS ~.1558 vs uniform .1596); weights: long-only L1=1 with low-vol tilt 1.2 | fix (origin_9): zero-volatility assets no longer produce NaN features for the whole cross-section"
+}

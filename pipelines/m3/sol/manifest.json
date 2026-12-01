@@ -1,0 +1,13 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "boost_log_l2_0_-1.txt",
+    "boost_resid_0_-1.txt",
+    "ensemble.json",
+    "lgb_l1_0.txt",
+    "lgb_l2_0.txt",
+    "lgb_wl1_0.txt",
+    "nn_0_45.pt",
+    "tabnn_0_44.pt"
+  ]
+}

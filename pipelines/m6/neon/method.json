@@ -1,0 +1,5 @@
+{
+  "name": "3family_corrgraph_rps_and_postcap07_hl120_multilb_har_mdp_gmvp_final",
+  "origin_refit": "origin_11",
+  "description": "Final expanding-window refit on full origin_11 history (1477 days through 2023-01-06). Three-family RPS ensemble combining (1) regime-adaptive circular multi-day Filtered Historical Simulation (B=4,5,10, 315d, bear_damp=0.90) + 5-day shrunk-covariance HAR Gaussian MC, (2) LightGBM volatility-driven FHS + risk-only ordinal cumulative residual Direct-RPS boosters, and (3) three distinct L4 GPU PyTorch neural architectures (CrossSectionalTransformer + CorrGraphAttentionNet + TemporalCrossNet, 3 seeds each, trained directly on exact differentiable RPS loss + Sinkhorn). Portfolio uses HAR-EWMA volatility fused with shrunk EWMA-120 correlation (shrink=0.15) in 60% MDP(cap 10%) + 40% GMVP(cap 4%) with multi-lookback (21/42/63d) smooth defensive bear-regime trend rotation and 7% post-tilt single-asset cap, scaled to L1=0.250001."
+}

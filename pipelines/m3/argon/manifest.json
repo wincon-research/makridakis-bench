@@ -1,0 +1,8 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "stat_models.py",
+    "ml_models.py",
+    "artifacts/ml_models.pkl"
+  ]
+}

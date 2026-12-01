@@ -1,0 +1,28 @@
+{
+  "approach": "Sector- and volatility-adaptive blend of Bayesian log-scale Gaussian processes, seasonal AutoARIMA and ETS, inverse-target-weighted empirical seasonal estimates, related-series factor/ratio forecasts, LightGBM and CUDA-trained PyTorch residual models. A mixture of robust level/regime forecasts is used for highly irregular series. The final fit uses a small, shrunk calendar-phase correction for the correlated pharmaceutical sales panel, learned from past forecast residuals. Quarterly forecasts include a weak multivariate ridge component. Automotive forecasts receive a 22% top-up from the seasonal Gaussian process. LightGBM and the two CUDA PyTorch fits were retrained from the expanded origin_1 history. The phase correction is refitted from the expanded history. A robust seasonal-template model gives extra weight to repeatable recent phase shapes for pharmaceuticals and vehicles. A volatility gate blends heavily inverse-target-tilted GP forecasts with a robust hidden-state forecast for sporadic-demand series; strongly seasonal controls use an additional regime ensemble. Highly correlated pharmaceutical peers partially pool phase shapes without sharing trend levels. The exact inverse-target-tilted Gaussian mixture median is used as a partner for automotive and volatile forecasts. Paper levels get a small prequential residual calibration. A bounded, peer-confirmed correction represents shifts in pharmaceutical phase shapes across recent cycles. Related series have weak soft coherence constraints only where older fits also predict a chronologically held-out cycle using peer histories.",
+  "validation": "Training-only rolling prefixes, with original forecast horizons and earlier cutoffs every three months. Mask zero/non-finite actuals, weight series equally, emphasize recent and same-phase origins, and report sensitivity by recent/same-phase cuts. Learned models use target labels only up to each historical cutoff. The seasonal correction is validated prequentially; unrestricted stacking was not retained.",
+  "replay": "Model weights and season correction are scoped to their fitting origin. If weights are unavailable on a compatible replay packet, the LightGBM residual model is refit from its inputs.",
+  "weighted_backtest_mape_pct": {
+    "auto_source_baseline": 15.42,
+    "refit_without_calibration": 15.42,
+    "shape_and_recalibration": 14.99,
+    "robust_and_pool": 14.58,
+    "mixture_median_calibrated": 14.5,
+    "phase_drift": 14.45,
+    "final_reconciled": 14.44
+  },
+  "weighted_backtest_sensitivity_pct": {
+    "recent_24_months": 13.59,
+    "fiscal_phase_matched": 14.41
+  },
+  "recent_full_horizons_equal_series_mape_pct": {
+    "automatic_baseline": 15.337,
+    "final": 14.716
+  },
+  "replay_checks": [
+    "354 finite unique ordered forecasts",
+    "identical manifest-only regeneration",
+    "input perturbations change predictions"
+  ],
+  "source_only_latest_annual_prefix_partial_horizon_mape_pct": 11.82
+}

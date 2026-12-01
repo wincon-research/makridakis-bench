@@ -1,0 +1,9 @@
+{
+  "name": "tri_family_length_aware_power_ensemble",
+  "families": [
+    "statistical (AutoETS, damped AutoETS, AutoARIMA, DynamicOptimizedTheta, log-AutoETS via statsforecast)",
+    "tabular (Global LightGBM with scale-invariant log-residual & deseasonalized features, smape-log + L1 objectives)",
+    "neural (PyTorch CUDA L4 TCNAttnNet, GRUAttnV2, and DecompResNet trained end-to-end with exact sMAPE loss)"
+  ],
+  "validation": "3-fold chronological rolling-origin CV (cutoffs 18, 24, 30 across all 111 series) with nested Leave-One-Fold-Out (LOFO) ensemble optimization. Baseline 50/50 AutoETS+AutoTheta CV3 sMAPE=16.992 (F18=16.259) -> Statistical blend CV3=16.079 -> LightGBM CV3=16.312 -> Neural Short=18.193 -> Final tri-family length-aware q=0.75 power-mean ensemble LOFO CV3 sMAPE=15.624 (F18=14.832, F24=16.648, F30=15.392)."
+}

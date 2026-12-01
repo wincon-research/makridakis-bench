@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "lgb_model.txt",
+    "nn_weights.pt",
+    "scaler.npz"
+  ]
+}

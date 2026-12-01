@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "lgb_models.pkl",
+    "torch_models.pt",
+    "ensemble_config.json"
+  ]
+}

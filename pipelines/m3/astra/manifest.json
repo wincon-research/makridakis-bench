@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    "ensemble.json",
+    "stat_cache.pkl",
+    "neural_full_0.pt",
+    "neural_full_1.pt",
+    "basis_full_0.pt",
+    "basis_full_1.pt",
+    "lgb_full_a.pkl",
+    "lgb_full_b.pkl",
+    "lgb_full_c.pkl",
+    "tab_full_0.pt",
+    "tab_full_1.pt",
+    "gate_full_local.pt",
+    "gate_full_local2.pt",
+    "gate_full_local3.pt",
+    "local_infer.pkl",
+    "gate_full_horizon.pt",
+    "gate_full_horizon2.pt",
+    "gate_full_twohorizon.pt",
+    "gate_full_cale.pt",
+    "gate_full_cal2e.pt",
+    "gate_full_cal.pt",
+    "gate_full_cal2.pt",
+    "validation_report.json"
+  ],
+  "entrypoint": "forecast.py"
+}

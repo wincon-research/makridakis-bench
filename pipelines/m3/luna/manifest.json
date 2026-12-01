@@ -1,0 +1,6 @@
+{
+  "artifacts": [
+    "lgbm_model.txt",
+    "nn_weights.pt"
+  ]
+}

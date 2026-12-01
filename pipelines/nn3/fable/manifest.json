@@ -1,0 +1,12 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "config.json",
+    "lgb_models.pkl",
+    "nn_weights.pt",
+    "lgbb_models.pkl",
+    "nnlog_weights.pt",
+    "lgbc_models.pkl",
+    "nngru_weights.pt"
+  ]
+}

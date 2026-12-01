@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "artifacts/lgb_model_1.txt",
+    "artifacts/lgb_model_2.txt",
+    "artifacts/nn_model.pt"
+  ]
+}

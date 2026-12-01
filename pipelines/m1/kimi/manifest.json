@@ -1,0 +1,9 @@
+{
+  "artifacts": [
+    "neural_final123.pt",
+    "neural_final234.pt",
+    "neural_final345.pt",
+    "neural_final456.pt"
+  ],
+  "entrypoint": "forecast.py"
+}

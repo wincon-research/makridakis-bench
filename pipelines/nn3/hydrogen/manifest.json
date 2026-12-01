@@ -1,0 +1,9 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "model_lib.py",
+    "artifacts/lgb_models.pkl",
+    "artifacts/nn_models.pt",
+    "artifacts/ensemble_config.json"
+  ]
+}

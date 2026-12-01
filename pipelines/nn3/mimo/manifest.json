@@ -1,0 +1,8 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "ml_lgb.pkl",
+    "mlp_full.pt",
+    "ml_meta.json"
+  ]
+}

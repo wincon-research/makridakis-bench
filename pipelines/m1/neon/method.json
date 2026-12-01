@@ -1,0 +1,8 @@
+{
+  "name": "baseline_log_theta_dot",
+  "description": "Fast statistical baseline blending log-space DynamicOptimizedTheta and AutoTheta via geometric mean.",
+  "validation": {
+    "scheme": "chronological last-horizon holdout on all 1001 training series (13816 cells)",
+    "val0_pooled_mape": 20.1
+  }
+}

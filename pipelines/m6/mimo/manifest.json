@@ -1,0 +1,8 @@
+{
+  "artifacts": [
+    "run_config.json",
+    "fitted_artifacts.json",
+    "validate.py",
+    "val_results.json"
+  ]
+}

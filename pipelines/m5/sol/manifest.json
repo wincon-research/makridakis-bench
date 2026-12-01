@@ -1,0 +1,9 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "recursive_final.txt",
+    "hier_final_avg.pt",
+    "hier5_final_avg.pt",
+    "group_final.txt"
+  ]
+}

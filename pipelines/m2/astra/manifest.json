@@ -1,0 +1,16 @@
+{
+  "artifacts": [
+    "statlib.py",
+    "research_extra.py",
+    "mlfeatures.py",
+    "neural.py",
+    "selection.json",
+    "lgb_models.pkl",
+    "nn_models.pt",
+    "crosslib.py",
+    "validation_report.json",
+    "advanced.py",
+    "cyclelib.py"
+  ],
+  "entrypoint": "forecast.py"
+}

@@ -1,0 +1,20 @@
+{
+  "artifacts": [
+    "config.json",
+    "data.py",
+    "features.py",
+    "features2.py",
+    "extra_transform.py",
+    "neural.py",
+    "aggregate.py",
+    "calendar_model.py",
+    "calendar_extended.py",
+    "reconcile_cv.py",
+    "recursive.py",
+    "composition.py",
+    "full_extra_swa.pt",
+    "full_direct10.pt",
+    "full_rec.txt"
+  ],
+  "entrypoint": "forecast.py"
+}

@@ -1,0 +1,13 @@
+{
+  "artifacts": [
+    "lgb_MONTHLY_ratio_a.txt",
+    "lgb_MONTHLY_ratio_b.txt",
+    "lgb_MONTHLY_log_a.txt",
+    "lgb_MONTHLY_log_b.txt",
+    "lgb_QUARTERLY.txt",
+    "lgb_meta.json",
+    "lgb_QUARTERLY_log.txt",
+    "lgb_YEARLY_log.txt",
+    "lgb_OTHER_log.txt"
+  ]
+}

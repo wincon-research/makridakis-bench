@@ -1,0 +1,28 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "models.json",
+    "treeF0.txt",
+    "treeF1.txt",
+    "treeF2.txt",
+    "emaF1300.pt",
+    "emaF3000.pt",
+    "emaF4500.pt",
+    "emaF6000.pt",
+    "em2F1300.pt",
+    "em2F2100.pt",
+    "em2F3000.pt",
+    "em2F4200.pt",
+    "gnF2350.pt",
+    "gnF4000.pt",
+    "gnF5500.pt",
+    "patchF2300.pt",
+    "patchF3500.pt",
+    "patchF4200.pt",
+    "skuF1300.pt",
+    "skuF2700.pt",
+    "topNNF1100.pt",
+    "topNNF1700.pt",
+    "topNNF2200.pt"
+  ]
+}

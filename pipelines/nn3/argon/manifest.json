@@ -1,0 +1,6 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "artifacts/global_models.pt"
+  ]
+}

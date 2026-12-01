@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "model_lgb.txt",
+    "model_mlp.pt",
+    "feats.py"
+  ]
+}

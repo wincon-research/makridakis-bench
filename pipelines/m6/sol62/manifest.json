@@ -1,0 +1,24 @@
+{
+  "artifacts": [
+    "tree_vol_0.txt",
+    "tree_vol_1.txt",
+    "tree_vol_2.txt",
+    "tree_vol_3.txt",
+    "nn_vol_0.pt",
+    "nn_vol_1.pt",
+    "nn_vol_2.pt",
+    "state_coefs.npy",
+    "nn_short_0.pt",
+    "nn_short_1.pt",
+    "nn_short_2.pt",
+    "nn_long_0.pt",
+    "nn_long_1.pt",
+    "nn_long_2.pt",
+    "state_port_coefs.npy",
+    "alpha_ridge_coef.npy",
+    "nn_smooth_0.pt",
+    "nn_smooth_1.pt",
+    "nn_smooth_2.pt",
+    "ordinal_reliab.npy"
+  ]
+}

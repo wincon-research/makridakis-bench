@@ -1,0 +1,23 @@
+{
+  "method": "eight_component_hybrid_sinkhorn_rps_and_beta_neutral_five_book_ir_ensemble",
+  "rps_components": {
+    "statistical_multi_horizon_empirical_bayes": 0.16,
+    "analytical_cross_sectional_volatility_beta_dispersion_prior": 0.28,
+    "lightgbm_cumulative_ordinal_regressors_4seed": 0.1,
+    "lightgbm_direct_quintile_regressors_4seed": 0.11,
+    "lightgbm_multiclass_softmax_classifiers_4seed": 0.13,
+    "pytorch_cuda_cross_asset_self_attention_structural_5seed": 0.14,
+    "pytorch_cuda_cross_asset_self_attention_residual_prior_5seed": 0.04,
+    "pytorch_cuda_dilated_tcn_sequence_encoder_4seed": 0.04,
+    "calibration": "50_50_geometric_arithmetic_pool_temp_1.06_plus_doubly_stochastic_sinkhorn"
+  },
+  "ir_components": {
+    "statistical_beta_neutral_cov_hedged_5d_10d_21d_residual_reversal_ls": 0.46,
+    "statistical_beta_neutral_cov_hedged_63d_126d_252d_trend_ls": 0.28,
+    "lightgbm_beta_neutral_cov_hedged_huber_sharpe_ranker_ls": 0.12,
+    "statistical_core_csmom_reversal_rps_tilt_lo": 0.07,
+    "pytorch_cuda_compact_direct_ir_network_5seed": 0.07,
+    "covariance": "multi_scale_ledoit_wolf_85pct_252d_15pct_63d_with_iterative_post_clip_beta_neutralization",
+    "target_l1_norm": 0.251
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "models.py",
+    "globalmodels.py"
+  ],
+  "entrypoint": "forecast.py"
+}

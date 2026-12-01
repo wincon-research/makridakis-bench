@@ -1,0 +1,4 @@
+{
+  "summary": "Fast statistical baseline combining AutoTheta and AutoETS (50/50 equal weight) via StatsForecast grouped dynamically by (season_length, horizon).",
+  "validation": "Baseline commit prior to full multi-family validation harness."
+}

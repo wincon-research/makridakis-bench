@@ -1,0 +1,9 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "ensemble.json",
+    "blend.json",
+    "lgbm.txt",
+    "mlp.pt"
+  ]
+}

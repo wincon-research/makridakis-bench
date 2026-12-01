@@ -1,0 +1,50 @@
+{
+  "model_family": "Heterogeneous Horizon-Dependent Ensemble (Statistical + Neural + Sample-Weighted Tabular)",
+  "components": [
+    {
+      "name": "AutoETS",
+      "type": "Statistical State-Space (ZZZ)"
+    },
+    {
+      "name": "AutoARIMA",
+      "type": "Statistical Box-Jenkins"
+    },
+    {
+      "name": "LightGBM",
+      "type": "Direct Multi-step GBDT with EWMA + Seasonal Lags + Exponential Sample Weights (48m half-life)"
+    },
+    {
+      "name": "NBEATS",
+      "type": "Neural Harmonic Decomposition (PyTorch L4 GPU)"
+    }
+  ],
+  "horizon_weighting": {
+    "short_h1_6": {
+      "AutoETS": 0.53,
+      "AutoARIMA": 0.14,
+      "LightGBM": 0.33,
+      "NBEATS": 0.0
+    },
+    "mid_h7_12": {
+      "AutoETS": 0.47,
+      "AutoARIMA": 0.34,
+      "LightGBM": 0.19,
+      "NBEATS": 0.0
+    },
+    "long_h13_18": {
+      "AutoETS": 0.31,
+      "AutoARIMA": 0.25,
+      "LightGBM": 0.11,
+      "NBEATS": 0.33
+    }
+  },
+  "validation_protocol": "Chronological training-only holdout (18 steps) and 2-window rolling origin validation",
+  "validation_results": {
+    "baseline_seasonal_naive_smape": 19.169,
+    "baseline_2window_smape": 19.5277,
+    "lightgbm_holdout_smape": 16.6951,
+    "lightgbm_window2_smape": 18.741,
+    "horizon_dep_ensemble_holdout_smape": 14.689,
+    "horizon_dep_ensemble_2window_smape": 15.765
+  }
+}

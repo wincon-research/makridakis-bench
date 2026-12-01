@@ -1,0 +1,10 @@
+{
+  "artifacts": [
+    "models/YEARLY.pt",
+    "models/QUARTERLY.pt",
+    "models/MONTHLY.pt",
+    "models/WEEKLY.pt",
+    "models/DAILY.pt",
+    "models/HOURLY.pt"
+  ]
+}

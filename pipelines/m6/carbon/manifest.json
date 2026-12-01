@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "features_lib.py",
+    "models_lib.py",
+    "artifacts/model_bundle.pt"
+  ]
+}

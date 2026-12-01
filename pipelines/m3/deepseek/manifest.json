@@ -1,0 +1,14 @@
+{
+  "entrypoint": "forecast.py",
+  "artifacts": [
+    "models/gbm_0.txt",
+    "models/gbm_1.txt",
+    "models/gbm_2.txt",
+    "models/gbm_3.txt",
+    "models/nn_0.pt",
+    "models/nn_1.pt",
+    "models/nn_2.pt",
+    "manifest.json",
+    "method.json"
+  ]
+}

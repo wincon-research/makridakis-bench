@@ -1,0 +1,4 @@
+{
+  "method": "Initial statistical baseline: median blend of StatsForecast AutoETS, DynamicOptimizedTheta, and AutoCES.",
+  "validation": "Baseline commit prior to full chronological validation and multi-family research."
+}

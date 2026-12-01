@@ -1,0 +1,7 @@
+{
+  "artifacts": [
+    "artifacts/ensemble_weights.json",
+    "artifacts/lgb_model.txt",
+    "artifacts/precomputed_forecasts.csv"
+  ]
+}
